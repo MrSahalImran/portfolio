@@ -1,4 +1,4 @@
-import { Cloud, TrendingDown, Code } from "lucide-react";
+import { ClipboardList, Code, Rocket } from "lucide-react";
 
 const AboutSection = () => {
   return (
@@ -12,25 +12,23 @@ const AboutSection = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <h3 className="text-2xl font-semibold">
-              DevOps &amp; Cloud Engineer
+              From first idea to customer results
             </h3>
 
             <p className="text-gray-700 dark:text-gray-300">
-              I design and automate cloud infrastructure, with a specialty in
-              FinOps — building systems that measurably reduce cloud spend. At
-              CloudKeeper I architected a multi-service Azure cost-optimization
-              platform and a change-detection engine that confirmed a 12% cut in
-              a client's monthly cloud bill. The platform flags idle and
-              oversized resources across compute, storage, networking, and
-              databases, and the detection engine verifies which fixes clients
-              actually shipped.
+              I'm a full stack product engineer. At CloudKeeper, I'm one of three
+              founding members of the Azure team. I join customer calls, find
+              where people struggle, write the specs, and build the product. I
+              architected Azure Tuner, a platform with 43 automated engines that
+              find savings in a customer's cloud, and an engine that works out
+              what customers really saved and prepares their monthly invoices.
             </p>
 
             <p className="text-gray-700 dark:text-gray-300">
-              I work across Azure and AWS with Kubernetes, Docker, and CI/CD,
-              and I keep hands-on full-stack skills (React, React Native,
-              Node.js, Go, Python) that let me build the very tools I deploy and
-              operate.
+              I build with React, Node.js, Python, and Go, and add LLM features
+              where they help. After launch, I stay with the customer: I join
+              onboarding calls, explain results, fix problems, and help teams
+              make the changes, across US, European, and Indian time zones.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
@@ -53,29 +51,13 @@ const AboutSection = () => {
             <div className="gradient-border p-6 card-hover">
               <div className="flex items-start gap-4">
                 <div className="p-3 rounded-full bg-primary/10">
-                  <Cloud className="h-6 w-6 text-primary" />
+                  <ClipboardList className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">Cloud &amp; DevOps</h4>
+                  <h4 className="font-semibold text-lg">Plan</h4>
                   <p className="text-gray-700 dark:text-gray-300">
-                    Automating cloud infrastructure and CI/CD across Azure and
-                    AWS, with Docker and Kubernetes (AKS).
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="gradient-border p-6 card-hover">
-              <div className="flex items-start gap-4">
-                <div className="p-3 rounded-full bg-primary/10">
-                  <TrendingDown className="h-6 w-6 text-primary" />
-                </div>
-                <div className="text-left">
-                  <h4 className="font-semibold text-lg">
-                    FinOps &amp; Cost Optimization
-                  </h4>
-                  <p className="text-gray-700 dark:text-gray-300">
-                    Building platforms that analyze and cut cloud spend — a
-                    verified 12% reduction for an enterprise client.
+                    Join customer calls, find the real problem, and write clear
+                    specs for what to build.
                   </p>
                 </div>
               </div>
@@ -87,12 +69,26 @@ const AboutSection = () => {
                 </div>
 
                 <div className="text-left">
+                  <h4 className="font-semibold text-lg">Build</h4>
+                  <p className="text-gray-700 dark:text-gray-300">
+                    Ship the whole product: web and mobile apps, APIs, data
+                    pipelines, and cloud deployment.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div className="gradient-border p-6 card-hover">
+              <div className="flex items-start gap-4">
+                <div className="p-3 rounded-full bg-primary/10">
+                  <Rocket className="h-6 w-6 text-primary" />
+                </div>
+                <div className="text-left">
                   <h4 className="font-semibold text-lg">
-                    Full-Stack Development
+                    Launch &amp; measure
                   </h4>
                   <p className="text-gray-700 dark:text-gray-300">
-                    Building web and mobile apps end to end with React, React
-                    Native, Node.js, Go, and Python.
+                    Onboard customers, watch how it runs, and check the results
+                    against live systems.
                   </p>
                 </div>
               </div>

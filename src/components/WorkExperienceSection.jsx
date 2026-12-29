@@ -4,16 +4,20 @@ const workExperience = [
   {
     id: 1,
     company: "CloudKeeper",
-    position: "DevOps Engineer",
-    duration: "Jul 2026 - Present",
+    position: "DevOps Product Engineer",
+    duration: "Jul 2026 – Present",
     location: "Noida, India",
     description:
-      "Own an Azure FinOps recommendation and change-detection platform end to end — building, deploying, and operating cloud cost-optimization tooling for enterprise clients.",
+      "One of three founding members of the Azure team. I take the product from customer calls and specs to launch, onboarding, and results.",
     achievements: [
-      "Architected a multi-service Azure FinOps platform orchestrating 16 cost-optimization engines into one combined report",
-      "Built a Change Detection Engine verifying implemented recommendations, confirming a realized 12% reduction in a client's monthly cloud spend",
-      "Containerized and deployed the platform on Azure Kubernetes Service (AKS); migrated internal workloads from AWS to Azure",
-      "Set up tenant-wide monitoring and alerting and scaled detection to a multi-customer model (577 tenants) with per-tenant SP auth",
+      "Planning: join customer calls, find where customers struggle, and write the specs for new features",
+      "Platform: architected Azure Tuner, an optimization platform with 43 automated engines, and moved Python engines to Go for 15–20× faster scans",
+      "Invoicing: built a Python engine that checks which recommendations customers carried out, prices the real saving from billing data in Snowflake, and creates the lines for monthly invoices, across 18 Azure resource types",
+      "Onboarding: built a React and Node.js app that sets up access, storage, and billing exports for new customers, and tells them what to fix when a step fails",
+      "User experience: redesigned the results page as a working React demo that makes 2,295 recommendations easy to scan",
+      "Customer reach: pitch the platform, join onboarding calls, explain results, and help customers make the changes, across US, European, and Indian time zones",
+      "Trust: audited 5,000+ recommendations against live systems and fixed the root causes of errors",
+      "Results: identified $2.7M+ a year in savings",
     ],
     isRecent: true,
     ongoing: true,
@@ -22,63 +26,45 @@ const workExperience = [
   {
     id: 7,
     company: "CloudKeeper",
-    position: "DevOps Trainee",
-    duration: "Jan 2026 - Jul 2026",
+    position: "DevOps (CRE) Engineer",
+    duration: "Jan 2026 – Jul 2026",
     location: "Noida, India",
     description:
-      "Ran client cloud cost analysis and built incident-intelligence tooling.",
+      "Built CloudPulse, a platform that groups live cloud alerts into incidents and uses LLMs to find the root cause.",
     achievements: [
-      "Conducted Azure cost optimization analysis, identifying right-sizing and reserved-instance opportunities",
-      "Built CloudPulse, an AI-powered incident intelligence platform correlating AWS/GCP alerts with LLM-based root cause analysis",
-      "Designed a multi-tenant backend in Go (Gin) with PostgreSQL, Redis, JWT, and WebSocket streaming",
-      "Integrated pgvector similarity search and set up CI/CD with GitHub Actions and containerized deployment on AWS ECS",
+      "Designed the multi-tenant backend in Go, PostgreSQL, and Redis, with pgvector search over similar past incidents",
+      "Built event-driven pipelines that take in AWS and GCP alerts, with background workers and structured logging",
+      "Deployed the services with Docker and AWS ECS",
     ],
     isRecent: false,
   },
 
   {
     id: 2,
-    company: "InstaDigii.com",
+    company: "InstaDigii",
     position: "React Native Developer",
     duration: "Sep 2025 – Jan 2026",
-    location: "Remote (Norway based company)",
+    location: "Remote (Norway-based)",
     description:
-      "Built a full-stack restaurant food-ordering platform and redesigned client websites.",
+      "Built and delivered a restaurant ordering app, and redesigned client websites.",
     achievements: [
-      "Built a cross-platform food-ordering app with React Native (Expo Router) and Zustand — menu, cart, orders, favorites, and profile",
-      "Implemented a complete auth flow: JWT, bcrypt, email OTP verification, and password reset",
-      "Built the Node.js/Express + MongoDB REST API with Cloudinary + Multer image uploads",
-      "Built a React admin dashboard for orders and menu management, and redesigned two production websites",
+      "Built the ordering app in React Native (Expo Router, Zustand), and a React dashboard where staff manage orders and menus",
+      "Built the REST APIs in Node.js, Express, and MongoDB, with JWT sign-in, email OTP verification, and password reset",
+      "Redesigned and rebuilt two production websites with responsive interfaces",
     ],
     isRecent: false,
   },
   {
     id: 3,
     company: "Naman Digital Pvt. Ltd.",
-    position: "Cloud & DevOps Intern",
-    duration: "Sep 2025 – Nov 2025",
+    position: "Cloud and Web Development Intern",
+    duration: "Jul 2025 – Nov 2025",
     location: "Remote",
-    description:
-      "Worked on cloud-native projects focusing on scalability, containerization, and secure deployments.",
+    description: "Built and deployed full stack web apps.",
     achievements: [
-      "Engineered a distributed personal cloud storage system using modern cloud architecture",
-      "Deployed Docker containerized applications on AWS EC2 with automated CI/CD pipelines",
-      "Built a cloud-based file conversion service and implemented multi-region deployment with load balancing",
-    ],
-    isRecent: false,
-  },
-  {
-    id: 5,
-    company: "Naman Digital Pvt. Ltd.",
-    position: "Web Development Intern",
-    duration: "Jul 2025 – Sep 2025",
-    location: "Remote",
-    description:
-      "Completed a 2-month virtual internship with emphasis on modern full-stack development.",
-    achievements: [
-      "Built and deployed a scalable blog platform using Hono + Cloudflare Workers",
-      "Developed a full-stack e-commerce application in Node.js with payment integration and admin panel",
-      "Applied clean architecture principles and collaborated to deliver production-grade features",
+      "Built a Node.js e-commerce app with payment integration and an admin dashboard",
+      "Built a blog platform on Cloudflare Workers",
+      "Deployed Docker apps on AWS EC2 with automated CI/CD pipelines",
     ],
     isRecent: false,
   },
@@ -106,8 +92,7 @@ const WorkExperienceSection = () => {
         </h2>
 
         <p className="text-center text-gray-600 dark:text-gray-400 mb-12 max-w-2xl mx-auto">
-          A journey through my professional experiences, internships, and
-          contributions to various organizations.
+          Where I've worked, what I built, and what changed because of it.
         </p>
 
         <div className="space-y-8">
@@ -139,7 +124,7 @@ const WorkExperienceSection = () => {
                 </div>
 
                 {/* Content */}
-                <div className="flex-1 space-y-4">
+                <div className="flex-1 space-y-4 text-left">
                   {/* Header */}
                   <div className="space-y-2">
                     <h3 className="text-xl md:text-2xl font-semibold">
@@ -173,7 +158,7 @@ const WorkExperienceSection = () => {
                       <div className="flex items-center gap-2 text-sm mb-1">
                         <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
                         <span className="font-medium text-green-600">
-                          Currently working on exciting projects...
+                          Current role
                         </span>
                       </div>
                     )}

@@ -16,18 +16,18 @@ const HeroSection = () => {
           </h1>
 
           <p className="text-xl md:text-2xl font-medium text-primary">
-            DevOps Engineer · Cloud &amp; FinOps
+            Full Stack Product Engineer
           </p>
 
           <p className="text-lg md:text-xl text-gray-800 dark:text-gray-300 max-w-2xl mx-auto">
-            I build and automate cloud infrastructure with a focus on FinOps —
-            designing platforms that measurably cut cloud spend, including a
-            verified 12% reduction for an enterprise client. Comfortable across
-            Azure, AWS, Kubernetes, Docker, and CI/CD, with full-stack roots.
+            I take products from first idea to customer results: planning,
+            building, launching, onboarding customers, and measuring what
+            changed. I'm one of three founding members of the Azure team at
+            CloudKeeper, where I've identified $2.7M+ a year in savings.
           </p>
 
           <div className="opacity-0 animate-fade-in-delay-4 pt-4">
-            <a href="#experience" className="cosmic-button">
+            <a href="#projects" className="cosmic-button">
               View My Work
             </a>
           </div>

@@ -18,9 +18,9 @@ const Home = () => {
       <main>
         <HeroSection />
         <AboutSection />
+        <ProjectsSection />
         <WorkExperienceSection />
         <SkillSection />
-        <ProjectsSection />
         <ContactSection />
       </main>
     </div>

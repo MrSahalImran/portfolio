@@ -181,6 +181,27 @@ const skills = [
     bgColor: "bg-sky-500/10",
     borderColor: "border-sky-500/20",
   },
+  {
+    name: "Django",
+    category: "backend",
+    icon: "/icons/django-plain.svg",
+    bgColor: "bg-green-700/10",
+    borderColor: "border-green-700/20",
+  },
+  {
+    name: "Snowflake",
+    category: "backend",
+    icon: "/icons/snowflake.svg",
+    bgColor: "bg-sky-500/10",
+    borderColor: "border-sky-500/20",
+  },
+  {
+    name: "Claude Code",
+    category: "tools",
+    icon: "/icons/claude.svg",
+    bgColor: "bg-orange-500/10",
+    borderColor: "border-orange-500/20",
+  },
 ];
 
 const categories = ["all", "frontend", "backend", "cloud", "tools"];
