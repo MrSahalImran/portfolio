@@ -11,12 +11,12 @@ const HeroSection = () => {
         <div className="space-y-6">
           <h1 className="text-4xl md:text-6xl font-bold tracking-tight">
             <span>Hi, I'm </span>
-            <span className="text-primary">Ishita{" "}</span>
-            <span className="text-gradient ml-2">Jahil{" "}</span>
+            <span className="text-primary">Sahal{" "}</span>
+            <span className="text-gradient ml-2">Imran{" "}</span>
           </h1>
 
           <p className="text-xl md:text-2xl font-medium text-primary">
-           A Stupid DevOps Engineer · Cloud &amp; FinOps
+            DevOps Engineer · Cloud &amp; FinOps
           </p>
 
           <p className="text-lg md:text-xl text-gray-800 dark:text-gray-300 max-w-2xl mx-auto">
